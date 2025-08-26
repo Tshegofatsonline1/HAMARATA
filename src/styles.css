@@ -1,0 +1,443 @@
+body{
+  text-align: center;
+}
+ hr {
+    width: 100px;
+ }
+
+#read {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+#read1 {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    font-weight: bolder;
+
+}
+
+#read a {
+    text-decoration: none;
+    color: white;
+}
+
+#read:hover {
+    background-color: orangered;
+    opacity: 0.7;
+}
+/** HOME PAGE*/
+
+/**.hero-section {
+   
+    background-image: url("/image/quatumcopy.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}**/
+
+.landing-page {
+    
+    background-image: url("/image/quatumcopy.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.intro, #nav {
+    background-color: #180D41;
+    opacity: 0.5;
+    padding: 10px;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+    margin-top: 5px;
+    margin: 0 auto;
+    align-items: center;
+    
+
+}
+#nav a {
+    color: white;
+    font-weight: 200px;
+
+}
+.intro-title {
+    font-size: 65px ;
+}
+
+.intro-title1 {
+    font-size: 20px;
+}
+
+
+#nav{
+    /*background-color: white;*/
+    color: white;
+}
+
+.heading {
+    color: white;
+    background-color: red;
+    padding: 10px;
+}
+
+/**LOG IN PAGE **/
+.login {
+    border: 1px solid;
+    padding: 10px;
+    width: fit-content;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+
+}
+
+form {
+    padding-top: 10px;
+
+}
+
+/** SERVICES PAGE **/
+
+.services {
+   
+    padding: 10px;
+    padding-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+
+    
+}
+.service {
+    text-align: center;
+}
+.service img {
+ width: 250px;
+}
+ /**ABOUT US */
+ .about {
+    text-align: center;
+    background-color: whitesmoke;
+    padding: 50px;
+ }
+
+.offers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    
+    
+    
+}
+
+.offer {
+    background-color: red;
+    padding: 50px;
+    color: white;
+
+}
+ .offer img {
+    width: 250px;
+    height: 200px;
+
+ }
+
+ .offer1 {
+    margin-top: 30px ;
+    border: 1px solid;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: white;
+ }
+
+.offer1 p, h3 {
+    color: black;
+
+}
+
+.choose-us {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    
+
+}
+
+.choose img {
+    width: 200px;
+}
+
+.community {
+    padding-top: 20px ;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.choose {
+    animation: appear  linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+
+.service, .offer1, .about, .offer, .affiliations{
+    
+    animation: appear  linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+
+/* MEDIA QUERIES */
+@media screen and (min-width: 992px) {
+    .intro-title {
+        font-size: 100px ;
+        padding-top: 0;
+    }
+   
+    .intro-title1 {
+        font-size: 30px;
+    }
+
+    #read {
+        margin-bottom: 250px;
+    }
+
+  
+
+}
+
+/* ACHIEVEMNTS */
+ 
+.goal, .stats {
+    color: white;
+    font-weight: lighter;
+}
+
+
+
+.goals {
+    background-image: url("/image/quantum1.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.goal1 {
+    margin: 20px;
+    padding: 20px;
+    background-color: black;
+    opacity: 0.7;
+}
+.goalss {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.text {
+    color: white;
+}
+
+.achievement1{
+    padding: 40px;
+}
+
+/* STAFF STYLES */
+
+#female img {
+    width: 100px;
+    height: 100px;
+}
+.product-slider{
+    position: relative;
+    width: 80%;
+    margin: 40px auto;
+    overflow: hidden;
+}
+
+.slider-container {
+    display: flex;
+    flex-wrap: nowrap;
+    transition: transform 0.5s ease-in;
+}
+
+.product-slide {
+    min-width: 200px;
+    margin: 20px;
+    padding: 20px;
+    border:1px solid #ddd ;
+    border-radius: 10px;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-slide img {
+     width: 200px;
+     height: 200px;
+     object-fit: cover;
+     border-radius: 10px 10px 0 0;
+}
+
+/* animate the slider*/
+.product-slide:hover .slider-container {
+    animation-play-state: paused;
+
+}
+.slider-container {
+    animation: slide 10s infinite;
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    20%{
+        transform: translateX(-300px);
+    }
+    40% {
+        transform: translateX(-600px);
+    }
+    60%{
+        transform: translateX(-900px);
+    }
+    80%{
+        transform: translateX(-1200px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+
+}
+
+.slider-container {
+    animation: slide 10s infinite;
+}
+
+/*AFFILIATIONS */
+.affiliations {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.affiliations img {
+    width: 250px;
+
+}
+
+.affiliate1 img{
+    width: 250px;
+    border-radius: 150px;
+
+}
+
+/* FOOTER */
+.footer a {
+    font-style: italic;
+    text-decoration: none;
+    color: white;
+}
+.footer a:hover {
+    color: blue;
+}
+
+.footer {
+    background-color: red;
+    padding: 10px;
+    color: white;
+    margin-top: 100px;
+}
+
+.footer h3 {
+    color: white;
+}
+
+#footer2 {
+    background-color: red;
+    padding: 40px;
+    color: white;
+    margin-top: 110px;
+}
+
+.footer3 a {
+    font-style: italic;
+    text-decoration: none;
+    color: white;
+}
+.footer3 a:hover {
+    color: blue;
+}
+
+.footer3 {
+    background-color: red;
+    padding: 10px;
+    color: white;
+    margin-top: 70px;
+
+}
+
+.footer3 h3 {
+    color: white;
+}
+
+/*CONTACT US */
+
+.location {
+    background-image: url("/image/quatum.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px;
+    
+}
+.location a {
+    text-decoration: none;
+}
+
+.location h1,  {
+    color: white;
+}
+
+.location a {
+    color: blue;
+}
+.location a:hover {
+    color: white;
+}
+
+#home {
+    color: white;
+    align-items: center;
+}
+
+.contact {
+    border: 1px solid;
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+   
+}
+
+#message {
+    padding-bottom:50px;
+}
+
